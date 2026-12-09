@@ -1,0 +1,16 @@
+Prototype complet (v11) — Les amis du parc Angrignon (1927–2027)
+
+IMPORTANT : Il s'agit uniquement d'un prototype local de travail.
+Ce fichier n'est pas en ligne et n'a pas été publié sur le site officiel de l'association.
+
+Nouveautés dans cette version (v11) :
+- Carte interactive Leaflet intégrée directement sur la page d'accueil (landing page), avec toutes les couches de la Carte 14, 14 repères interactifs et la couche Vision 2022 retirée.
+- Architecture complète alignée sur le site de l'association :
+  * Accueil (Hero, Carte interactive, Mission & Implications, Vision & Logo, Archives & Terrain, Organismes membres, Conseil d'administration 2026, Mention légale / NEQ 1173979338)
+  * Le parc (Milieu naturel protégé, Lieu plein d'histoire, Origine du nom Angrignon, Évolution des limites / 96,46 ha, Le parc aujourd'hui et demain, Fréquentation)
+  * Nos activités (Calendrier complet 2026 + 5 priorités municipales)
+  * Nos publications (Documents soumis à la Ville, Consultations OCPM 2024/2022/2018, Rapports annuels 2022–2025, Finances)
+  * Dans les médias (Revue de presse complète 2026 à 2021)
+  * Nous contacter (Coordonnées, Facebook, Devenir membre)
+
+Pour ouvrir : extraire l'archive .zip puis double-cliquer sur index.html dans un navigateur web.
